@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KÄRU PÕHIKOOL</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Slick CSS -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <!-- Slick theme (необязательно, но красиво) -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+</head>
+<body>
+  <header class="site-header">
+    <img class="logo-img" src="img/logo.png"/>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Avaleht</a></li>
+        <li><a href="https://karukool.ope.ee">E-päevik</a></li>
+        <li><a href="https://eliis.eu/auth/login">Eliis</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="contact-block">
+        <div class="contact-info">5340 6474</div>
+        <div class="contact-info">info@karukool.edu.ee</div>
+        <a class="social" href="https://www.facebook.com/search/top?q=k%C3%A4ru%20p%C3%B5hikool">Facebook</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="values-section">
+
+    <div class="single-item">
+      <img src="img/slider.png" alt="Slide 1">
+      <img src="img/slider.png" alt="Slide 1">
+      <img src="img/slider.png" alt="Slide 1">
+      <img src="img/slider.png" alt="Slide 1">
+    </div>
+
+  </section> 
+
+  <main class="main-content">
+
+    <section class="school">
+      <div class="section-header">
+        <button class="section-title">Kontaktid</button>
+        <button class="menu-toggle" onclick="toggleMenu('schoolMenu')">☰</button>
+      </div>
+      <div class="menu hidden school-menu" id="schoolMenu">
+        <a href="index.html">Avaleht</a>
+        <a href="uudised.html">Uudised</a>
+        <a href="oppetoo.html">Õppetöö</a>
+        <a href="koolipere.html">Koolipere</a>
+        <a href="koolielu.html">Koolielu</a>
+        <a href="dokumendid.html">Dokumendid</a>
+      </div>
+      
+    </section>
+
+    <section class="schedule-section">
+
+        <h3>Kool</h3>
+            <div class="schedule-block">
+                <p>Õpetajate tuba</p>
+                <p>tel +372 5886 4410</p>
+                <p>info@karukool.edu.ee</p>
+                <p>Direktor</p>
+                <p>tel + 372 5340 6474</p>
+                <pdirektor@karukool.edu.ee></p>
+                    
+            </div>
+        
+      </section>
+
+    <section class="schedule-section">
+      <h3>Lasteaed</h3>
+        <div class="schedule-block">
+
+            <p>Rühmade kontaktid</p>
+            <p>info@karukool.edu.ee</p>
+            <p>tel +372 57501715</p>
+                
+            <p>Kooli söökla</p>
+            <p>Kontakttelefon</p>
+            <p>kokk@karukool.edu.ee</p>
+            <p>tel +372 5300 2385</p>
+      
+        </div>
+      
+    </section>
+
+    <section class="schedule-section">
+        <h3>Kooli söökla</h3>
+          <div class="schedule-block">
+                
+              <p>Kontakttelefon</p>
+              <p>kokk@karukool.edu.ee</p>
+              <p>tel +372 5300 2385</p>
+        
+          </div>
+        
+      </section>
+
+</main>
+
+    <footer class="site-footer">
+      <div class="footer-section">
+        <p>Aadress</p>
+        <a>Aia 20, Käru alevik, 79201, Türi vald, Järvamaa</a>
+        <p>Registrikood</p>
+        <a>75026537</a>
+      </div>
+        <div class="footer-section">
+         <p>Google Maps</p>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2064.898033377756!2d25.143909112123104!3d58.83249105058461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46ecd319fd69b6e3%3A0xd1db00fefa64bdd8!2sAia%20tn%2020%2C%20K%C3%A4ru%2C%2079201%20J%C3%A4rva%20maakond!5e0!3m2!1sru!2see!4v1744804376659!5m2!1sru!2see" width="150" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="footer-section">
+          <li><a href="kontakt.html"><button>Kontakt</button></a></li>
+          <li><a href="dokumendid.html"><button>Dokumendid</button></a></li>
+        </div>
+        <div class="footer-section">
+          <ul>
+            <li><a href="https://tyriraamat.ee/karu-raamatukogu/"><button>Raamatukogu</button></a></li>
+            <li><a href="https://karumuuseum.ee"><button>Käru Muuseum</button></a></li>
+            <li><a href="https://www.tyri.ee/karu-noortetuba"><button>Käru Noortekeskus</button></a></li>
+            <li><a href="https://www.tyri.ee"><button>Türi Vald</button></a></li>
+          </ul>
+        </div>
+      </footer>
+    
+      <script src="script.js"></script>
+      <script>
+        function toggleMenu(id) {
+          const menu = document.getElementById(id);
+          menu.classList.toggle('hidden');
+        }
+      </script>
+    
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Slick JS -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <!-- Инициализация -->
+    <script>
+      $(document).ready(function(){
+        $('.single-item').slick({
+          dots: true,
+          arrows: true,
+          autoplay: true,
+          autoplaySpeed: 3000
+        });
+      });
+    </script>
+    
+    </body>
+    </html>
+    

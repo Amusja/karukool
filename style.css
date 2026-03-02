@@ -1,0 +1,675 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #000;
+}
+
+.site-header, .site-footer {
+  background: #c6efff;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.site-header .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.main-nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 24px;
+}
+
+.main-nav ul {
+  list-style: none;       /* Убирает точки */
+  display: flex;          /* Располагает пункты в строку */
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav li {
+  margin: 0 25px;         /* Отступы между пунктами */
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 24px;
+}
+
+.main-nav a:hover {
+  color: #0056b3;
+  font-weight: bold;
+}
+
+.header-controls button {
+  margin: 0 5px;
+}
+
+.values-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  gap: 3rem;
+  background: #f8f8f8;
+  flex-wrap: wrap;
+}
+
+.keywords {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.row span {
+  background: #ddd;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.section-title {
+  font-size: 22px;           /* увеличим размер */
+  padding: 12px 24px;
+  background-color: #64bfff;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  color: white;
+}
+
+.menu {
+  position: absolute;
+  z-index: 1000;
+  background-color: #64bfff;
+  padding: 12px;
+  border-radius: 20px;
+  display: flex;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  gap: 15px;
+}
+
+.school-menu {
+  top: 76%;
+  left: 20%;
+  flex-direction: column;
+}
+
+.kindergarten-menu {
+  top: 76%;
+  right: 20%;
+  flex-direction: column;
+}
+
+.menu.hidden {
+  display: none;
+}
+
+.menu a {
+  background: white;
+  margin: 5px 0;
+  padding: 0.5rem;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  padding: 8px 16px;
+  display: block;
+  text-decoration: none;
+}
+
+.day-plan ul {
+  padding-left: 20px;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 1rem 0;
+}
+
+.site-footer button {
+  background: #4da6ff;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin: 4px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+.section-header {
+  display: flex;
+  justify-content: center; /* Центрирование по горизонтали */
+  align-items: center;
+  gap: 20px;
+  margin: 1rem 0;
+  position: relative;
+  gap: 12px;
+}
+
+.menu-toggle {
+  font-size: 2rem; /* Увеличение размера иконки */
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.logo-img {
+  height: 75px;
+  width: 250px;
+}
+
+.header-controls {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.contact-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.social {
+  color: black;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.lang-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px; /* Расстояние между кнопками */
+}
+
+.lang-buttons button {
+  padding: 6px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.search-form {
+  display: flex;
+  margin: 1rem 0;
+}
+
+.search-input {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  width: 200px;
+}
+
+.search-button {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-left: none;
+  border-radius: 0 6px 6px 0;
+  background-color: #64bfff;
+  color: white;
+  cursor: pointer;
+}
+
+.flower-img {
+  display: flex;
+  height: 150px;
+  width: 150px;
+}
+
+.schedule-section {
+  text-align: center;
+  padding: 1rem;
+}
+
+.schedule-block {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 1;
+  color: #000;
+}
+
+.schedule-block strong {
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  margin-top: 10px;
+}
+
+.day-plan {
+  text-align: center;
+  padding: 1rem;
+}
+
+.day-plan2 {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 1;
+  color: #000;
+}
+
+.day-plan2 strong {
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  margin-top: 10px;
+}
+
+.kool {
+  height: 170px;
+  width: 270px;
+  padding: auto;
+}
+
+.kool2 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool3 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool4 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool5 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool6 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool7 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool8 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool9 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.kool10 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.school-news {
+  font-size: 22px;           /* увеличим размер */
+  padding: 10px 22px;
+  background-color: #64bfff;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  max-width: 150px; 
+}
+
+.schoolNew {
+  padding: 12px 24px;
+}
+
+.preschoolNew {
+  padding: 22px 24px;
+}
+
+.preschool-news {
+  font-size: 22px;           /* увеличим размер */
+  padding: 10px 22px;
+  background-color: #64bfff;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  max-width: 150px; 
+}
+
+.children1{
+  height: 170px;
+  width: 270px;
+  padding: auto;
+}
+
+.children2 {
+  height: 170px;
+  width: 135px;
+  padding: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.single-item {
+  max-width: 1400px;
+  max-height: auto;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* или center, если хочешь выравнивание по центру */
+  gap: 10px; /* расстояние между элементами */
+}
+
+.footer-section button {
+  font-size: 14px;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 20px;
+  background-color: #71bfff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  min-width: 140px;
+}
+
+.footer-section a {
+  text-decoration: underline;
+  color: #360065;
+  font-weight: bold;
+  text-align: center;
+}
+
+.footer-section.no-bullets a {
+  text-decoration: none;
+}
+
+/* Убираем точки (bullets) */
+.footer-section ul,
+.footer-section li {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.doks {
+  height: 100px;
+  width: 100px;
+}
+
+.koolipere {
+  height: 1000px;
+  width: 1125px;
+}
+
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  font-weight: bold;
+  border-radius: 25px;
+  background-color: #7bc5ff;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.tab-content {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 1;
+  color: #000;
+}
+
+.hidden {
+  display: none;
+}
+
+.paevakava {
+  background-color: #64b5f6; /* цвет фона */
+  color: white; /* цвет текста */
+  font-size: 18px; /* размер текста (уменьшено) */
+  padding: 16px 32px; /* внутренние отступы */
+  border-radius: 40px; /* скругление углов */
+  display: inline-block; /* чтобы фон обнимал текст */
+  text-align: center;
+  font-weight: bold;
+}
+
+.tab_content {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 1;
+  color: #000;
+}
+
+.sub-navbar {
+  display: flex;
+  padding: 0; /* убрали большой отступ вокруг */
+  gap: 12px;
+  justify-content: flex-start;
+  margin-top: 20px;
+  background-color: transparent; /* фон убран отсюда */
+  padding: 22px 24px;
+}
+
+.sub-navbar a {
+  display: inline-block;
+  background-color: #64bfff;
+  padding: 6px 14px; /* уменьшенный фон */
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px; /* опционально — скругления */
+}
+
+
+.sub-navbar a:hover {
+  color: #0056b3;
+  font-weight: bold;
+}
+
+.Kogupäevakool {
+  padding: 22px 24px;
+}
+
+
+.karu-ssilki a {
+  display: inline-block;
+  font-size: 18px;
+  padding: 22px 24px;
+  text-decoration: none;
+  color: #000;
+}
+
+.karu-ssilki a:hover {
+  text-decoration: underline;
+}
+
+.photo {
+  height: 100px;
+  width: 100px;
+}
+
+
+.tunniplaan {
+  padding: 22px 24px;
+}
+
+.tunniplaan-tema {
+  padding: 22px 24px;
+  color: white;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin: auto;
+}
+
+.tunniplaan-tema a {
+  display: inline-block;
+  background-color: #64bfff;
+  padding: 6px 14px; /* уменьшенный фон */
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px; /* опционально — скругления */
+}
+
+.paevakool-tema {
+  padding: 22px 24px;
+  color: white;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin: auto;
+}
+
+.paevakool-tema a {
+  display: inline-block;
+  background-color: #64bfff;
+  padding: 6px 14px; /* уменьшенный фон */
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px; /* опционально — скругления */
+}
+
+
+.galerii-tema {
+  padding: 22px 24px;
+  color: white;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin: auto;
+}
+
+.galerii-tema a {
+  display: inline-block;
+  background-color: #64bfff;
+  padding: 6px 14px; /* уменьшенный фон */
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px; /* опционально — скругления */
+}
+
+
+.buss-tema {
+  padding: 22px 24px;
+  color: white;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin: auto;
+}
+
+.buss-tema a {
+  display: inline-block;
+  background-color: #64bfff;
+  padding: 6px 14px; /* уменьшенный фон */
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 4px; /* опционально — скругления */
+}
+
+.sub-navbar.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #64bfff;
+  text-align: center;
+}
+
+.icon {
+  height: 150px;
+  width: 150px;
+}
+
+.img-ring {
+  height: 150px;
+  width: 150px;
+  padding: 22px 24px;
+}
+
+.ruhm1 {
+  padding: 22px 24px;
+}
+
+.ruhm2 {
+  padding: 22px 24px;
+}
+
+.ruhm3 {
+  padding: 22px 24px;
+}
+
+.ruhm-img {
+  height: 270px;
+  width: 270px;
+}
+
+.egle {
+  height: 150px;
+  width: 150px;
+}
+
+.hurmi {
+  height: 150px;
+  width: 150px;
+}
